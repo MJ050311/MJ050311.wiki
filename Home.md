@@ -1,1 +1,1 @@
-Welcome to the MJ050311 wiki!
+202410117 컴퓨터공학과 이민준
